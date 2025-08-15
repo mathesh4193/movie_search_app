@@ -23,7 +23,6 @@ const Pagination = ({ currentPage, totalPages, onPageChange, isLoading }) => {
 
   return (
     <div className="flex items-center justify-center space-x-2 mt-8">
-      {/* Previous button */}
       <button
         onClick={() => onPageChange(currentPage - 1)}
         disabled={currentPage === 1 || isLoading}
@@ -32,7 +31,6 @@ const Pagination = ({ currentPage, totalPages, onPageChange, isLoading }) => {
         Previous
       </button>
       
-      {/* First page */}
       {visiblePages[0] > 1 && (
         <>
           <button
@@ -48,7 +46,6 @@ const Pagination = ({ currentPage, totalPages, onPageChange, isLoading }) => {
         </>
       )}
       
-      {/* Page numbers */}
       {visiblePages.map((page) => (
         <button
           key={page}
@@ -64,7 +61,6 @@ const Pagination = ({ currentPage, totalPages, onPageChange, isLoading }) => {
         </button>
       ))}
       
-      {/* Last page */}
       {visiblePages[visiblePages.length - 1] < totalPages && (
         <>
           {visiblePages[visiblePages.length - 1] < totalPages - 1 && (
@@ -80,7 +76,6 @@ const Pagination = ({ currentPage, totalPages, onPageChange, isLoading }) => {
         </>
       )}
       
-      {/* Next button */}
       <button
         onClick={() => onPageChange(currentPage + 1)}
         disabled={currentPage === totalPages || isLoading}

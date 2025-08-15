@@ -1,10 +1,8 @@
 import axios from 'axios';
 
-// OMDB API base URL and API key
 const API_BASE_URL = 'https://www.omdbapi.com/';
-const API_KEY = process.env.REACT_APP_OMDB_API_KEY || '4b54d3ab'; // Replace with your actual API key
+const API_KEY = process.env.REACT_APP_OMDB_API_KEY || '4b54d3ab'; 
 
-// Create axios instance
 const api = axios.create({
   baseURL: API_BASE_URL,
   timeout: 10000,
@@ -25,7 +23,6 @@ export const searchMovies = async (searchTerm, type = '', page = 1) => {
       page: page,
     };
 
-    // Add type filter if specified
     if (type) {
       params.type = type;
     }
@@ -64,7 +61,7 @@ export const getMovieDetails = async (imdbID) => {
     const params = {
       apikey: API_KEY,
       i: imdbID,
-      plot: 'full', // Get full plot instead of short
+      plot: 'full', 
     };
 
     const response = await api.get('', { params });

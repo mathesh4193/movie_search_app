@@ -30,7 +30,7 @@ const SearchPage = ({ favorites, onToggleFavorite }) => {
       if (result.success) {
         setMovies(result.data);
         setTotalResults(result.totalResults);
-        setTotalPages(Math.ceil(result.totalResults / 10)); // OMDB returns 10 results per page
+        setTotalPages(Math.ceil(result.totalResults / 10)); 
       } else {
         setError(result.error);
         setMovies([]);
@@ -92,7 +92,6 @@ const SearchPage = ({ favorites, onToggleFavorite }) => {
         setMovies(result.data);
         setTotalResults(result.totalResults);
         setTotalPages(Math.ceil(result.totalResults / 10));
-        // Scroll to top of results
         window.scrollTo({ top: 0, behavior: 'smooth' });
       } else {
         setError(result.error);
@@ -127,7 +126,6 @@ const SearchPage = ({ favorites, onToggleFavorite }) => {
         isLoading={loading}
       />
 
-      {/* Results Section */}
       {loading && (
         <div className="flex items-center justify-center py-12">
           <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600"></div>
@@ -145,7 +143,6 @@ const SearchPage = ({ favorites, onToggleFavorite }) => {
 
       {movies.length > 0 && !loading && (
         <>
-          {/* Results Summary */}
           <div className="mb-6">
             <p className="text-gray-600">
               Found {totalResults} result{totalResults !== 1 ? 's' : ''}
@@ -154,7 +151,6 @@ const SearchPage = ({ favorites, onToggleFavorite }) => {
             </p>
           </div>
 
-          {/* Movies Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6 mb-8">
             {movies.map((movie) => (
               <MovieCard
@@ -166,7 +162,6 @@ const SearchPage = ({ favorites, onToggleFavorite }) => {
             ))}
           </div>
 
-          {/* Pagination */}
           <Pagination
             currentPage={currentPage}
             totalPages={totalPages}
