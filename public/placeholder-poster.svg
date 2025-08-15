@@ -1,0 +1,6 @@
+<svg width="300" height="450" viewBox="0 0 300 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="300" height="450" fill="#F3F4F6"/>
+<path d="M150 225C166.569 225 180 211.569 180 195C180 178.431 166.569 165 150 165C133.431 165 120 178.431 120 195C120 211.569 133.431 225 150 225Z" fill="#9B9BA0"/>
+<path d="M150 280C166.569 280 180 266.569 180 250C180 233.431 166.569 220 150 220C133.431 220 120 233.431 120 250C120 266.569 133.431 280 150 280Z" fill="#9B9BA0"/>
+<text x="150" y="350" text-anchor="middle" fill="#9B9BA0" font-family="Arial" font-size="14">No Poster Available</text>
+</svg> 
